@@ -3,7 +3,7 @@
    Semua tombol "Unduh untuk Android" (navbar, hero, footer)
    otomatis ngambil dari satu link ini.
    ========================================================== */
-var LINK_MEDIAFIRE = "https://www.mediafire.com/file/hd31re2dj6a8hat/Netls-apk.zip/file";
+var LINK_MEDIAFIRE = "https://liliyanadezenith.github.io/Netls-downloader.id/";
 
 /* Nomor WhatsApp + GoPay. Satu nomor dipakai dua-duanya (format 62...) */
 var NOMOR = '6288801883795';
