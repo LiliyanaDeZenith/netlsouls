@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Netls`Oules, TikTok Downloader untuk Android</title>
+<meta name="description" content="Netls`Oules: TikTok Downloader yang Indonesia banget dan menyenangkan. Gratis untuk Android.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== 1. NAVBAR ===== -->
+<header class="wrap top">
+  <a class="logo" href="#">Netls`Oules</a>
+  <nav>
+    <a href="#fitur">Fitur</a>
+    <a href="#traktir">Traktir</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+  <!-- MEDIAFIRE: link-nya diatur di script.js (cari tulisan LINK_MEDIAFIRE) -->
+  <a class="btn sm" href="#" data-mediafire>Unduh untuk Android</a>
+  <button class="burger" id="burger" type="button" aria-label="Pengaturan" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button>
+  <!-- WHATSAPP: nomor diatur di script.js (cari NOMOR). Dipakai juga buat GoPay di Traktir -->
+  <div class="scrim" id="scrim"></div>
+  <aside class="drawer" id="menu" aria-label="Menu pengaturan">
+    <div class="dh"><b>Pengaturan</b><button class="x" id="x" type="button" aria-label="Tutup">×</button></div>
+    <a class="mi" href="#" data-wa="bantuan" target="_blank" rel="noopener"><span>Bantuan?</span><small>WhatsApp</small></a>
+    <a class="mi" href="#" data-wa="bug" target="_blank" rel="noopener"><span>Error atau bug?</span><small>WhatsApp</small></a>
+    <button class="mi" type="button" role="switch" aria-checked="false" id="dark"><span>Mode gelap</span><i class="sw"></i></button>
+    <button class="mi" type="button" id="about-btn"><span>Tentang APK</span></button>
+    <div class="mi"><span>Bahasa</span><span class="seg" data-keep><button type="button" data-lang="id" aria-pressed="true">Indonesia</button><button type="button" data-lang="en" aria-pressed="false">English</button></span></div>
+    <button class="mi" type="button" role="switch" aria-checked="false" id="auto"><span>Aktifkan update otomatis</span><i class="sw"></i></button>
+    <div class="mi"><span>Ukuran APK</span><b class="sz"></b></div>
+    <!-- BANNER: gambar & link banner diatur di script.js (cari BANNER_SRC) -->
+    <a class="banner" id="banner" href="#" target="_blank" rel="noopener" hidden><img id="bannerImg" alt="Banner" width="736" height="414"></a>
+  </aside>
+</header>
+
+<main>
+
+<!-- ===== 2. HERO ===== -->
+<section class="hero">
+  <div class="wrap">
+    <h1>Netls`Oules</h1>
+    <p class="lede">TikTok Downloader yang <span class="scr">Indonesia</span> banget dan <span class="scr b">Menyenangkan</span> dipakai.</p>
+    <p class="sub">Tempel tautan videonya, ketuk unduh, selesai.</p>
+    <div class="cta">
+      <!-- MEDIAFIRE: tombol utama hero, otomatis ngambil dari LINK_MEDIAFIRE -->
+      <a class="btn" href="#" data-mediafire>Unduh untuk Android</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 3. STATS BAR ===== -->
+<div class="band">
+  <ul>
+    <li>Versi <b>4.0</b></li>
+    <li><b>100K+</b> download</li>
+    <li><b>50K+</b> pembaca tiap bulan</li>
+    <li><b>Gratis</b></li>
+  </ul>
+</div>
+
+<!-- ===== 4. FITUR ===== -->
+<section id="fitur">
+  <div class="wrap">
+    <h2>Fitur</h2>
+    <p class="intro">Yang kamu butuhkan buat simpan video TikTok, tanpa ribet.</p>
+    <ul class="feat">
+      <li><h3>Tanpa watermark</h3><p>Video tersimpan bersih, tanpa logo TikTok di pojoknya.</p></li>
+      <li><h3>Kualitas asli</h3><p>Resolusinya ikut video aslinya, tidak dikecilkan.</p></li>
+      <li><h3>Simpan audio saja</h3><p>Butuh suaranya saja? Ambil sebagai MP3.</p></li>
+      <li><h3>Tempel lalu unduh</h3><p>Salin tautan video, tempel di aplikasi, ketuk unduh. Tidak perlu daftar akun.</p></li>
+      <li><h3>Ringan</h3><p>Ukuran aplikasinya kecil dan jalan mulus di HP kelas menengah ke bawah.</p></li>
+      <li><h3>Berbahasa Indonesia</h3><p>Menu dan petunjuknya berbahasa Indonesia dari awal sampai akhir.</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===== 5. TRAKTIR ===== -->
+<section class="inv give" id="traktir">
+  <div class="wrap">
+    <div>
+      <h2>Traktir</h2>
+      <p>Netls`Oules gratis dipakai. Kalau terbantu, boleh traktir kopi buat nambah biaya server dan waktu begadang bikin pembaruan.</p>
+    </div>
+    <div class="side">
+      <svg class="mug" viewBox="0 0 120 110" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M20 40 H88 V70 C88 90 74 100 54 100 C34 100 20 90 20 70 Z M88 48 C108 48 108 78 86 80 M12 106 H100 M40 28 C34 20 46 16 40 8 M56 28 C50 20 62 16 56 8 M72 28 C66 20 78 16 72 8"/>
+      </svg>
+      <!-- GOPAY: nomornya ngambil dari NOMOR di script.js -->
+      <span class="pay">Transfer lewat GoPay</span>
+      <button class="btn" id="copy" type="button">Salin nomor GoPay</button>
+      <small>Nominal bebas, berapa pun berarti.</small>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 6. FAQ ===== -->
+<section id="faq">
+  <div class="wrap">
+    <h2>FAQ</h2>
+    <p class="intro">Pertanyaan yang sering ditanya.</p>
+    <div class="faq">
+      <details>
+        <summary>Apakah Netls`Oules benar-benar gratis?</summary>
+        <p>Ya. Tidak ada biaya unduh dan tidak ada langganan. Kalau mau mendukung, ada menu Traktir di atas.</p>
+      </details>
+      <details>
+        <summary>Ada versi iPhone?</summary>
+        <p>Belum. Saat ini Netls`Oules baru tersedia untuk Android.</p>
+      </details>
+      <details>
+        <summary>Cara memasangnya bagaimana?</summary>
+        <p>Unduh file lewat tombol di atas, lalu buka file-nya. Kalau HP menanyakan, izinkan “Instal dari sumber tidak dikenal”, kemudian ketuk Instal.</p>
+      </details>
+      <details>
+        <summary>Bisa unduh video dari akun privat?</summary>
+        <p>Tidak. Hanya video yang bisa dibuka secara publik.</p>
+      </details>
+      <details>
+        <summary>Hasil unduhan tersimpan di mana?</summary>
+        <p>Biasanya di galeri atau folder Download di HP kamu.</p>
+      </details>
+      <details>
+        <summary>Boleh diunggah ulang?</summary>
+        <p>Video tetap milik pembuatnya. Minta izin dulu kalau mau memakainya lagi, dan cantumkan kreditnya.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ===== 7. FOOTER ===== -->
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <a class="logo" href="#">Netls`Oules</a>
+      <nav>
+        <a href="#fitur">Fitur</a>
+        <a href="#traktir">Traktir</a>
+        <a href="#faq">FAQ</a>
+        <!-- MEDIAFIRE: link footer, otomatis ngambil dari LINK_MEDIAFIRE -->
+        <a href="#" data-mediafire>Unduh untuk Android</a>
+      </nav>
+    </div>
+    <p class="fine">© 2026 Netls`Oules.id. Netls`Oules tidak berafiliasi dengan TikTok maupun ByteDance.</p>
+  </div>
+</footer>
+
+<dialog id="about">
+  <h3>Tentang APK</h3>
+  <p>Netls`Oules adalah TikTok Downloader untuk Android. Gratis, ringan, dan berbahasa Indonesia.</p>
+  <dl>
+    <dt>Versi</dt><dd>4.0</dd>
+    <dt>Ukuran</dt><dd class="sz"></dd>
+    <dt>Platform</dt><dd>Android</dd>
+    <dt>Harga</dt><dd>Gratis</dd>
+    <dt>Unduhan</dt><dd>100K+</dd>
+  </dl>
+  <button class="btn sm" type="button" id="close">Tutup</button>
+</dialog>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
